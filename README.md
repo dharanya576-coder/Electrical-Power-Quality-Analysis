@@ -4,13 +4,12 @@ Python-Based Electrical Power Quality Analysis and Visualization System
 
 ## Project Overview
 
-This project is a Python-based electrical power quality analysis system developed using Streamlit. It analyzes single-phase electrical data and identifies common power quality disturbances through an interactive dashboard.
+This project is a Python-based Electrical Power Quality Analysis System developed using Streamlit. It analyzes single-phase electrical data and identifies common power quality disturbances through an interactive dashboard.
 
 The system supports both CSV file uploads and simulation-based analysis.
 
 ## Features
 
-- Electrical parameter analysis
 - RMS Voltage and RMS Current measurement
 - Frequency measurement
 - Power Factor analysis
@@ -39,29 +38,29 @@ The system supports both CSV file uploads and simulation-based analysis.
 
 ## Project Demo Video
 
-[Click here to watch the Project Demo](https://drive.google.com/file/d/1DrCy4pCFZP6v1iGZvXK_K0q5qULllSrr/view?usp=sharing)
+[Click here to watch the Project Demo](https://drive.google.com/file/d/1bCQVR7ac-i79J0-FQNyM8iToFwSkAbtZ/view?usp=sharing)
 
 ## Installation and Execution
 
-### 1. Clone the Repository
+### Step 1: Clone the Repository
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-### 2. Open the Project Folder
+### Step 2: Open the Project Folder
 
 ```bash
 cd Electrical-Power-Quality-Analysis
 ```
 
-### 3. Install Required Libraries
+### Step 3: Install Required Libraries
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run the Application
+### Step 4: Run the Application
 
 ```bash
 streamlit run app.py
@@ -84,7 +83,7 @@ Electrical-Power-Quality-Analysis/
 
 ## Project Outcome
 
-The system provides an interactive dashboard for analyzing electrical power quality parameters, detecting disturbances, visualizing waveforms, and generating analysis reports.
+This system provides an interactive dashboard to analyze electrical power quality parameters, identify disturbances, visualize waveforms, and generate analysis reports.
 
 ## Developed By
 
